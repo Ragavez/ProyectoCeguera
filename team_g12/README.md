@@ -1,6 +1,6 @@
 # Example submission (Part 1)
 
-**Members:** Víctor Gallegos Ramírez, Cristina Arranz Aviles
+**Members:** Víctor Gallegos Ramírez, Cristina Arranz Avilés
 
 ## Method
 
